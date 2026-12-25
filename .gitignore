@@ -1,0 +1,6 @@
+# pcap-enc-probe (vexoros4) local ignores
+.cache/
+Thumbs.db
+.pytest_cache/
+.obsidian/workspace.json
+.DS_Store
