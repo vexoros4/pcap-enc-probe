@@ -1,0 +1,1 @@
+Fetches a CSV export of pcap metadata over HTTP, detects UTF-8 vs Latin-1 encoding, prints key=value stats, and supports a -q quiet flag.
